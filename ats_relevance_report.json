@@ -1,0 +1,208 @@
+{
+  "overall_ats_score": 85,
+  "category_scores": {
+    "technical_skills": 83,
+    "tools_platforms": 80,
+    "soft_skills": 80,
+    "experience_requirements": 90,
+    "ats_keywords": 85
+  },
+  "topic_comparison": {
+    "technical_skills": [
+      {
+        "jd_item": "R",
+        "best_resume_match": "R",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "Python",
+        "best_resume_match": "Python",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "SQL",
+        "best_resume_match": "SQL",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "MongoDB querying",
+        "best_resume_match": "MongoDB querying",
+        "relevance_score": 90,
+        "status": "matched"
+      }
+    ],
+    "tools_platforms": [
+      {
+        "jd_item": "Cloud environment",
+        "best_resume_match": "AWS",
+        "relevance_score": 70,
+        "status": "similar"
+      },
+      {
+        "jd_item": "Data analysis libraries",
+        "best_resume_match": "Pandas",
+        "relevance_score": 40,
+        "status": "partial"
+      }
+    ],
+    "soft_skills": [
+      {
+        "jd_item": "Good written and verbal communication skills",
+        "best_resume_match": "Predictive Modeling",
+        "relevance_score": 0,
+        "status": "missing"
+      },
+      {
+        "jd_item": "Problem-solving and roadblock resolution",
+        "best_resume_match": "Deep Learning",
+        "relevance_score": 0,
+        "status": "missing"
+      }
+    ],
+    "experience_requirements": [
+      {
+        "jd_item": "1-2+ years of relevant analytic experience",
+        "best_resume_match": "Time-series forecasting",
+        "relevance_score": 90,
+        "status": "matched"
+      }
+    ],
+    "ats_keywords": [
+      {
+        "jd_item": "data-oriented programming",
+        "best_resume_match": "ensemble time-series forecasting",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "data mining",
+        "best_resume_match": "patient-risk prediction",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "data modeling",
+        "best_resume_match": "MLOps workflow",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "NLP",
+        "best_resume_match": "NLP pipeline development",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "ML",
+        "best_resume_match": "Deep Learning",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "RAG",
+        "best_resume_match": "LLM-powered RAG document comparison",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "vector embeddings",
+        "best_resume_match": "Hugging Face",
+        "relevance_score": 40,
+        "status": "partial"
+      },
+      {
+        "jd_item": "LLMs",
+        "best_resume_match": "LLM-powered RAG document comparison",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "data visualization",
+        "best_resume_match": "data visualization",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "SQL querying",
+        "best_resume_match": "SQL query optimization",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "MongoDB querying",
+        "best_resume_match": "MongoDB querying",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "cloud environment",
+        "best_resume_match": "AWS",
+        "relevance_score": 70,
+        "status": "similar"
+      },
+      {
+        "jd_item": "Generative AI",
+        "best_resume_match": "LLM-powered RAG document comparison",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "prompt engineering",
+        "best_resume_match": "LLM-powered RAG document comparison",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "model evaluation",
+        "best_resume_match": "Deep Learning",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "document processing",
+        "best_resume_match": "NLP pipeline development",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "text analysis",
+        "best_resume_match": "NLP pipeline development",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "data validation frameworks",
+        "best_resume_match": "ETL pipeline automation",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "quality assurance systems",
+        "best_resume_match": "ETL pipeline automation",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "performance analysis and optimization",
+        "best_resume_match": "SQL query optimization",
+        "relevance_score": 90,
+        "status": "matched"
+      },
+      {
+        "jd_item": "machine learning algorithms",
+        "best_resume_match": "Deep Learning",
+        "relevance_score": 90,
+        "status": "matched"
+      }
+    ]
+  },
+  "high_priority_gaps": [
+    "Good written and verbal communication skills",
+    "Problem-solving and roadblock resolution",
+    "Data analysis libraries"
+  ],
+  "reasoning_notes": []
+}
