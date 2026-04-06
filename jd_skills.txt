@@ -1,0 +1,55 @@
+{
+  "technical_skills": [
+    "Python",
+    "R",
+    "SQL",
+    "MongoDB querying",
+    "Data analysis libraries",
+    "RAG",
+    "LLM",
+    "Vector embeddings",
+    "Semantic search analysis",
+    "Generative AI"
+  ],
+  "tools_platforms": [
+    "Cloud environment",
+    "Visualization software",
+    "Data mining",
+    "Machine learning algorithms",
+    "Statistical analysis",
+    "Data engineering",
+    "Data visualization"
+  ],
+  "soft_skills": [
+    "Good written and verbal communication skills",
+    "Problem-solving and roadblock resolution",
+    "Data science best practices and quality standards"
+  ],
+  "experience_requirements": [
+    "1-2+ years of relevant analytic experience",
+    "Experience working in 1 cloud environment",
+    "Experience with large data sets from multiple data sources"
+  ],
+  "ats_keywords": [
+    "Data Science",
+    "Contract Analysis",
+    "Extract Key Information",
+    "Data-Oriented Programming",
+    "NLP",
+    "ML",
+    "RAG",
+    "LLM",
+    "Vector Embeddings",
+    "Document Processing",
+    "Text Analysis",
+    "Cloud Environment",
+    "SQL",
+    "MongoDB",
+    "Python",
+    "Data Analysis",
+    "Statistics",
+    "Data Engineering",
+    "Performance Analysis",
+    "Metrics Optimization"
+  ]
+}

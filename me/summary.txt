@@ -1,0 +1,7 @@
+Data Scientist and Data Analyst with ~3 years of experience across analytics, machine learning, and applied AI. I completed my MS in Data Science from Northeastern University (Dec 2025) and am actively seeking full-time opportunities across data science and analytics roles.
+
+Most recently, as a Data Scientist Co-op at Boehringer Ingelheim, I worked end-to-end across the data pipeline - analyzing large datasets, building forecasting models for sales trends, and developing ML- and LLM-powered solutions to support business and regulatory workflows. This included SQL-based analysis, dashboarding, automation, and deploying scalable systems such as RAG-based chatbots and document intelligence tools.
+
+Previously at Cognizant, I delivered analytics solutions through optimized SQL pipelines, BI dashboards, and reporting workflows, enabling stakeholders to make faster, data-driven decisions on high-volume datasets.
+
+I enjoy bridging analytics and machine learning using descriptive and diagnostic analytics to understand what’s happening, and predictive models to drive smarter decisions. My interests include applied ML, NLP/LLMs, experimentation, and scalable analytics systems.
