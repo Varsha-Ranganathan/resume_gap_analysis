@@ -1,55 +1,42 @@
 {
   "technical_skills": [
-    "Python",
     "R",
+    "Python",
     "SQL",
-    "MongoDB querying",
-    "Data analysis libraries",
-    "RAG",
-    "LLM",
-    "Vector embeddings",
-    "Semantic search analysis",
-    "Generative AI"
+    "MongoDB querying"
   ],
   "tools_platforms": [
     "Cloud environment",
-    "Visualization software",
-    "Data mining",
-    "Machine learning algorithms",
-    "Statistical analysis",
-    "Data engineering",
-    "Data visualization"
+    "Data analysis libraries"
   ],
   "soft_skills": [
     "Good written and verbal communication skills",
-    "Problem-solving and roadblock resolution",
-    "Data science best practices and quality standards"
+    "Problem-solving and roadblock resolution"
   ],
   "experience_requirements": [
-    "1-2+ years of relevant analytic experience",
-    "Experience working in 1 cloud environment",
-    "Experience with large data sets from multiple data sources"
+    "1-2+ years of relevant analytic experience"
   ],
   "ats_keywords": [
-    "Data Science",
-    "Contract Analysis",
-    "Extract Key Information",
-    "Data-Oriented Programming",
+    "data-oriented programming",
+    "data mining",
+    "data modeling",
     "NLP",
     "ML",
     "RAG",
-    "LLM",
-    "Vector Embeddings",
-    "Document Processing",
-    "Text Analysis",
-    "Cloud Environment",
-    "SQL",
-    "MongoDB",
-    "Python",
-    "Data Analysis",
-    "Statistics",
-    "Data Engineering",
-    "Performance Analysis",
-    "Metrics Optimization"
+    "vector embeddings",
+    "LLMs",
+    "data visualization",
+    "SQL querying",
+    "MongoDB querying",
+    "cloud environment",
+    "Generative AI",
+    "prompt engineering",
+    "model evaluation",
+    "document processing",
+    "text analysis",
+    "data validation frameworks",
+    "quality assurance systems",
+    "performance analysis and optimization",
+    "machine learning algorithms"
   ]
 }
