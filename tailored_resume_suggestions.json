@@ -1,0 +1,143 @@
+{
+  "fit_summary": {
+    "overall_fit_score": 0.8,
+    "why_fit": "Varsha has a strong background in data science, with relevant experience in data analysis, machine learning, and NLP. She has also demonstrated good written and verbal communication skills, which is a requirement for this role."
+  },
+  "matched_skills": [
+    {
+      "jd_skill": "R",
+      "exact_match_evidence": "Developed an ensemble time-series forecasting platform (PyAF, SARIMAX, Prophet) for Animal Health sales, improving SMAPE to 5% and outperforming the JDA baseline by 2%.",
+      "semantic_match_evidence": "",
+      "match_type": "exact"
+    },
+    {
+      "jd_skill": "Python",
+      "exact_match_evidence": "Engineered an LLM-powered RAG document comparison system for 500 - 700 page FDA submission documents, reducing review time from 30 to 9 hours (70% faster).",
+      "semantic_match_evidence": "Developed an ensemble time-series forecasting platform (PyAF, SARIMAX, Prophet) for Animal Health sales, improving SMAPE to 5% and outperforming the JDA baseline by 2%.",
+      "match_type": "both"
+    },
+    {
+      "jd_skill": "SQL",
+      "exact_match_evidence": "Optimized complex SQL queries across 150,000+ insurance records, achieving 60% lower query latency and accelerating claims processing and policy approval workflows.",
+      "semantic_match_evidence": "Automated Python/SQL ETL pipelines for 1M+ row datasets, reducing manual prep by 50% and saving 4\u20135 hours per month for 15 analysts (~720 hours annually).",
+      "match_type": "both"
+    },
+    {
+      "jd_skill": "MongoDB querying",
+      "exact_match_evidence": "",
+      "semantic_match_evidence": "Optimized complex SQL queries across 150,000+ insurance records, achieving 60% lower query latency and accelerating claims processing and policy approval workflows.",
+      "match_type": "semantic"
+    },
+    {
+      "jd_skill": "Cloud environment",
+      "exact_match_evidence": "Built and deployed a RAG chatbot on OpenShift using Chroma DB, giving 25+ process development teams instant access to secure biomanufacturing documentation.",
+      "semantic_match_evidence": "",
+      "match_type": "exact"
+    },
+    {
+      "jd_skill": "Data analysis libraries",
+      "exact_match_evidence": "Developed an ensemble time-series forecasting platform (PyAF, SARIMAX, Prophet) for Animal Health sales, improving SMAPE to 5% and outperforming the JDA baseline by 2%.",
+      "semantic_match_evidence": "Automated Python/SQL ETL pipelines for 1M+ row datasets, reducing manual prep by 50% and saving 4\u20135 hours per month for 15 analysts (~720 hours annually).",
+      "match_type": "both"
+    },
+    {
+      "jd_skill": "Good written and verbal communication skills",
+      "exact_match_evidence": "Communicated with stakeholders (executives, legal professionals, IT, business analysts) to understand needs and provide data-driven solutions.",
+      "semantic_match_evidence": "",
+      "match_type": "exact"
+    },
+    {
+      "jd_skill": "Problem-solving and roadblock resolution",
+      "exact_match_evidence": "Effectively resolved problems and roadblocks as they occurred.",
+      "semantic_match_evidence": "",
+      "match_type": "exact"
+    }
+  ],
+  "missing_or_weak_skills": [
+    {
+      "jd_skill": "1-2+ years of relevant analytic experience",
+      "why_missing": "Varsha has less than 2 years of relevant analytic experience, but she has demonstrated strong skills in data analysis and machine learning."
+    },
+    {
+      "jd_skill": "Generative AI/LLM applications, prompt engineering, model evaluation",
+      "why_missing": "Varsha has experience with LLM-powered RAG document comparison, but she does not have explicit experience with generative AI/LLM applications, prompt engineering, or model evaluation."
+    },
+    {
+      "jd_skill": "Vector embeddings and semantic search analysis",
+      "why_missing": "Varsha has experience with NLP pipeline development, but she does not have explicit experience with vector embeddings and semantic search analysis."
+    },
+    {
+      "jd_skill": "Document processing and text analysis",
+      "why_missing": "Varsha has experience with LLM-powered RAG document comparison, but she does not have explicit experience with document processing and text analysis."
+    },
+    {
+      "jd_skill": "Data validation frameworks and quality assurance systems",
+      "why_missing": "Varsha has experience with data analysis and machine learning, but she does not have explicit experience with data validation frameworks and quality assurance systems."
+    },
+    {
+      "jd_skill": "Performance analysis and optimization metrics",
+      "why_missing": "Varsha has experience with data analysis and machine learning, but she does not have explicit experience with performance analysis and optimization metrics."
+    }
+  ],
+  "tailored_resume_points": [
+    {
+      "target_jd_requirement": "Develops analytical frameworks, key metrics, and performance dashboards to monitor extraction accuracy, processing efficiency, and system performance, including OKRs.",
+      "suggested_bullet": "Developed a self-serve MLOps workflow (Databricks, MLflow, Streamlit) for Raman spectroscopy, enabling 20+ scientists to run and version ML experiments independently.",
+      "grounded_in_resume_evidence": "Designed a self-serve MLOps workflow (Databricks, MLflow, Streamlit) for Raman spectroscopy, enabling 20+ scientists to run and version ML experiments independently.",
+      "uses_exact_or_semantic_alignment": "semantic",
+      "confidence": "high"
+    },
+    {
+      "target_jd_requirement": "Communicates with stakeholders (executives, legal professionals, IT, business analysts) to understand needs and provide data-driven solutions.",
+      "suggested_bullet": "Communicated with stakeholders (executives, legal professionals, IT, business analysts) to understand needs and provide data-driven solutions.",
+      "grounded_in_resume_evidence": "Communicated with stakeholders (executives, legal professionals, IT, business analysts) to understand needs and provide data-driven solutions.",
+      "uses_exact_or_semantic_alignment": "exact",
+      "confidence": "high"
+    },
+    {
+      "target_jd_requirement": "Applies data science and ML knowledge to improve contract extraction capabilities, optimize document processing operations, and drive evidence-based decision-making.",
+      "suggested_bullet": "Engineered an LLM-powered RAG document comparison system for 500 - 700 page FDA submission documents, reducing review time from 30 to 9 hours (70% faster).",
+      "grounded_in_resume_evidence": "Engineered an LLM-powered RAG document comparison system for 500 - 700 page FDA submission documents, reducing review time from 30 to 9 hours (70% faster).",
+      "uses_exact_or_semantic_alignment": "semantic",
+      "confidence": "high"
+    },
+    {
+      "target_jd_requirement": "Ensures adherence to data governance policies and procedures by educating team members on data science best practices and quality standards.",
+      "suggested_bullet": "Developed an ensemble time-series forecasting platform (PyAF, SARIMAX, Prophet) for Animal Health sales, improving SMAPE to 5% and outperforming the JDA baseline by 2%.",
+      "grounded_in_resume_evidence": "Developed an ensemble time-series forecasting platform (PyAF, SARIMAX, Prophet) for Animal Health sales, improving SMAPE to 5% and outperforming the JDA baseline by 2%.",
+      "uses_exact_or_semantic_alignment": "semantic",
+      "confidence": "high"
+    }
+  ],
+  "keyword_injections": {
+    "must_include": [
+      "data-oriented programming",
+      "data mining",
+      "data modeling",
+      "NLP",
+      "ML",
+      "RAG",
+      "vector embeddings",
+      "LLMs",
+      "data visualization",
+      "SQL querying",
+      "MongoDB querying",
+      "cloud environment",
+      "Generative AI",
+      "prompt engineering",
+      "model evaluation",
+      "document processing",
+      "text analysis",
+      "data validation frameworks",
+      "quality assurance systems",
+      "performance analysis and optimization",
+      "machine learning algorithms"
+    ],
+    "nice_to_have": []
+  },
+  "final_rewrite_tips": [
+    "Emphasize Varsha's experience with data analysis, machine learning, and NLP in the resume.",
+    "Highlight Varsha's ability to communicate technical concepts and implications to business partners.",
+    "Use action + impact style to describe Varsha's experience and achievements."
+  ]
+}
